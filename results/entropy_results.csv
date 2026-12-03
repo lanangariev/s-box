@@ -1,0 +1,3 @@
+image,mode,total_pixels,entropy_bits_per_pixel,difference_from_8
+original (plaintext),Grayscale 8-bit,262144,7.3898844386344855,0.6101155613655145
+ciphertext,Grayscale 8-bit,262144,7.999386559566526,0.0006134404334741106
