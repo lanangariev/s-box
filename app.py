@@ -88,10 +88,6 @@ sbox, inv_sbox = load_boxes()
 
 # ------------------------------------------------------------------ header
 st.title("🔐 ML-Based S-Box untuk Image Encryption")
-st.caption(
-    "S-Box 8-bit hasil Simulated Annealing + Machine Learning (Firzha) · "
-    "Enkripsi PSD-v1 + MBCR/UACI (Faiz) · Entropy & histogram (Bila)"
-)
 
 tab_sbox, tab_enc, tab_dec, tab_rand, tab_diff = st.tabs(
     ["1. S-Box", "2. Enkripsi", "3. Dekripsi", "4. Randomness", "5. MBCR & UACI"]
